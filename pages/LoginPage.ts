@@ -2,6 +2,7 @@ import type{ Page } from '@playwright/test';
 export class LoginPage{
     constructor(private page:Page) {}
     async open(){
+        await this.page.goto(`https://thedappled.com/testing/cross-browser/shop?a=wpxWKFKk-_uN`);
         await this.page.goto('/testing/page-objects/shop?a=nkKHLliJt6hU');
 
     }

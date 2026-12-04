@@ -28,6 +28,6 @@ test.describe('annotations practice page', { tag: '@practice' }, () => {
     test.skip(browserName === 'webkit', 'Clipboard is not supported on WebKit');
     test.info().annotations.push({ type: 'browser', description: browserName });
     await page.getByTestId('copy-link').click();
-    await expect(page.getByTestId('copy-status')).toHaveText('Link copied');
+    await expect(page.getByTestId('copied-link')).toHaveText('https://thedappled.com/r/weekly-sales');
   });
 });
