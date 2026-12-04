@@ -1,8 +1,8 @@
 
 import { test as base } from '@playwright/test';
-import { LoginPage } from '../../pages/LoginPage';
-import { ProductsPage } from '../../pages/ProductsPage';
-import { CartPage } from '../../pages/CartPage';
+import { LoginPage } from '../pages/LoginPage';
+import { ProductsPage } from '../pages/ProductsPage';
+import { CartPage } from '../pages/CartPage';
 
 export const test = base.extend<{ loginPage: LoginPage; productsPage: ProductsPage; cartPage: CartPage }>({
   loginPage: async ({ page }, use) => use(new LoginPage(page)),

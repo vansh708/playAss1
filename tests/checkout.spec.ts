@@ -1,4 +1,4 @@
-import { test, expect } from './fixtures/fixtures';
+import { test, expect } from '../fixtures/fixtures';
 
 test('checks out two products', async ({ loginPage, productsPage, cartPage }) => {
   await loginPage.open();
